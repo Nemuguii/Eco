@@ -1,0 +1,309 @@
+
+:root {
+    --primary-green: #2ecc71;
+    --dark-green: #27ae60;
+    --accent-green: #108d29;
+    --text-light: #f4f4f4;
+    --glass-bg: rgba(255, 255, 255, 0.1);
+    --glass-border: rgba(255, 255, 255, 0.2);
+    --glass-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.37);
+     --genshin-gold: #e5b80b;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Montserrat', sans-serif;
+    color: var(--text-light);
+    background-color: #000;
+    overflow-x: hidden;
+}
+
+h1, h2, h3 {
+    font-family: 'Fraunces', serif;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+ul {
+    list-style: none;
+}
+
+/* --- HEADER & NAV --- */
+
+header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    padding: 20px 5%; 
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    z-index: 1000;
+    background: rgba(0, 0, 0, 0.8);
+    backdrop-filter: blur(10px);
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.5);
+    border-bottom: 2px solid var(--primary-green); /
+      
+}
+
+header.sticky {
+    
+    padding: 15px 5%;
+    transition: padding 0.4s ease; 
+}
+
+.logo {
+    font-size: 2rem;
+    font-weight: 700;
+    color: var(--primary-green);
+    letter-spacing: 2px;
+  
+}
+
+.nav-links {
+    display: flex;
+    gap: 30px;
+}
+
+.nav-links li a {
+    font-size: 0.9rem;
+    font-weight: 600;
+    letter-spacing: 1px;
+    transition: 0.3s;
+    position: relative;
+}
+
+.nav-links li a:hover, 
+.nav-links li a.active {
+    color: var(--primary-green);
+}
+
+.nav-links li a::after {
+    content: '';
+    position: absolute;
+    width: 0;
+    height: 2px;
+    bottom: -5px;
+    left: 0;
+    background-color: var(--primary-green);
+    transition: 0.3s;
+}
+
+.nav-links li a:hover::after,
+.nav-links li a.active::after {
+    width: 100%;
+}
+
+/* Mobile Menu Icon */
+.menu-toggle {
+    display: none;
+    font-size: 1.5rem;
+    cursor: pointer;
+    color: white;
+}
+
+/* --- SECTIONS COMMON --- */
+section {
+    min-height: 100vh;
+    width: 100%;
+    position: relative;
+    display: flex;
+    align-items: center;
+    padding: 100px 5%; 
+}
+
+
+.bg-home {
+    background: linear-gradient(rgba(0,0,0,0.3), rgba(0,0,0,0.6)), url('educ_img/anime-style-mountains-landscape.jpg');
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed; /* Parallax effect */
+    border-top: 15px solid var(--primary-green);
+}
+
+.bg-action {
+    background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.8)), url('educ_img/Nature\ Anime\ Wallpap.png');
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+}
+
+.bg-climate {
+    background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.8)), url('educ_img/Anime\ Nature\ 4K\ Wall.png');
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+}
+
+/* --- HOME SECTION --- */
+.home-content {
+    max-width: 800px;
+    animation: fadeIn 1.5s ease;
+}
+
+.home-content h1 {
+    font-size: 4rem;
+    line-height: 1.1;
+    margin-bottom: 20px;
+}
+
+.home-content h1 span {
+    color: var(--primary-green);
+}
+
+.home-content p {
+    font-size: 1.1rem;
+    line-height: 1.6;
+    margin-bottom: 30px;
+    max-width: 630px;
+    opacity: 0.9;
+}
+
+.cta-btn {
+    display: inline-block;
+    padding: 12px 35px;
+    background: var(--dark-green);
+    color: #fff;
+    border-radius: 30px;
+    font-weight: 600;
+    transition: 0.3s ease;
+    box-shadow: 0 5px 15px rgba(39, 174, 96, 0.4);
+}
+
+.cta-btn:hover {
+    background: var(--primary-green);
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px rgba(46, 204, 113, 0.6);
+}
+
+/* --- ECO ACTION SECTION --- */
+.section-container {
+    width: 100%;
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+.section-header {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.section-header h2 {
+    font-size: 3rem;
+    color: var(--primary-green);
+    margin-bottom: 10px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.section-header p {
+    font-size: 1.2rem;
+    opacity: 0.8;
+}
+
+.grid-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+}
+
+.glass-card {
+    background: var(--glass-bg);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border: 1px solid var(--glass-border);
+    border-radius: 16px;
+    padding: 30px;
+    transition: 0.4s ease;
+    box-shadow: var(--glass-shadow);
+}
+
+/* hover effect on glass cards */
+.glass-card:hover {
+    transform: translateY(-10px);
+    background: rgba(255, 255, 255, 0.15);
+    border-color: var(--genshin-gold); 
+}
+
+.glass-card h3 {
+    font-size: 1.5rem;
+    margin-bottom: 15px;
+    color: var(--primary-green);
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.glass-card p {
+    font-size: 0.95rem;
+    line-height: 1.6;
+    color: #e0e0e0;
+}
+
+
+.climate-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr); 
+    gap: 30px;
+}
+
+
+footer {
+    background: #111;
+    color: #777;
+    text-align: center;
+    padding: 20px;
+    font-size: 0.8rem;
+}
+
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+
+@media (max-width: 900px) {
+    .home-content h1 { font-size: 3rem; }
+    .climate-grid { grid-template-columns: 1fr; }
+   
+    .menu-toggle { display: block; }
+    .nav-links {
+        position: absolute;
+        top: 70px;
+        right: -100%;
+        width: 100%;
+        height: 100vh;
+        background: rgba(0,0,0,0.95);
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        transition: 0.5s ease;
+    }
+    .nav-links.active { right: 0; }
+    .nav-links li { margin: 20px 0; }
+    .nav-links li a { font-size: 1.5rem; }
+}
+
+@media (max-width: 480px) {
+    .home-content h1 { font-size: 2.2rem; }
+    section { padding: 80px 20px; }
+    .section-header h2 { font-size: 2rem; }
+}
+
+
+
+

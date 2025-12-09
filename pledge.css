@@ -1,0 +1,250 @@
+/* --- GLOBAL STYLES (For a dark, eco-friendly theme) --- */
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #111e1f; /* Very dark background */
+    color: #e0e6e7; /* Light text color */
+    margin: 0;
+    padding: 0;
+    line-height: 1.6;
+}
+
+strong {
+    color: #ff9900; /* Orange accent for emphasis */
+}
+
+/* --- HERO SECTION --- */
+
+.hero {
+    background: #1e3a40; /* Slightly lighter background for the header */
+    color: #fff;
+    padding: 40px 20px;
+    text-align: center;
+    border-bottom: 5px solid #49c5b6; /* Teal accent line */
+}
+
+.hero h1 {
+    font-size: 2.5em;
+    color: #ff9900; /* Orange title */
+    margin-bottom: 10px;
+}
+
+.hero p {
+    font-size: 1.2em;
+    color: #a8a8a8;
+}
+
+/* --- STORIES/GRID LAYOUT BASE (Used for the PLEDGE categories) --- */
+
+.storytelling {
+    padding: 40px 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.stories-grid {
+    display: grid;
+    /* Allows up to four or five cards to fit on extremely wide screens,
+       but ensures a responsive minimum card width of 240px. */
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); 
+    gap: 30px;
+}
+
+
+/* --- PLEDGE CATEGORY STYLES --- */
+
+.pledge-category {
+    background: #2b3b3d;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.5);
+    border: 1px solid #3d6065;
+}
+
+.pledge-category h2 {
+    color: #49c5b6; /* Teal accent color */
+    border-bottom: 2px solid #3d6065;
+    padding-bottom: 10px;
+    margin-top: 0;
+    font-size: 1.5em;
+}
+
+.pledge-category ul {
+    list-style: none;
+    padding: 0;
+}
+
+.pledge-category li {
+    margin-bottom: 15px;
+    display: flex; 
+    align-items: center; 
+}
+
+.pledge-category label {
+    font-size: 1em;
+    cursor: pointer;
+    color: #e0e6e7;
+    margin-left: 10px; 
+}
+
+.pledge-category input[type="checkbox"] {
+    margin-top: 0; 
+    min-width: 18px;
+    min-height: 18px;
+    accent-color: #ff9900;
+}
+
+
+/* --- COMMITMENT FORM AREA --- */
+
+.commitment-area {
+    grid-column: 1 / -1; 
+    padding: 40px;
+    text-align: center;
+    background: #1e3a40;
+    border-radius: 12px;
+    margin-top: 30px;
+}
+
+.commitment-area h2 {
+    color: #ff9900;
+    margin-bottom: 25px;
+}
+
+.form-group {
+    margin-bottom: 15px;
+    max-width: 700px; 
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.commitment-check {
+    display: flex;
+    align-items: center; 
+    justify-content: center;
+}
+
+.commitment-check label {
+    margin-left: 10px;
+    font-size: 1.1em;
+    cursor: pointer;
+    color: #e0e6e7;
+    /* Allows the text to wrap on small screens, which is better than clipping */
+    white-space: normal; 
+    text-align: left;
+    max-width: 90%; /* Prevent stretching too far */
+}
+
+.commitment-area input[type="text"],
+.commitment-area input[type="email"] {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #3d6065;
+    border-radius: 8px;
+    background: #2b3b3d;
+    color: #e0e6e7;
+    box-sizing: border-box;
+    font-family: inherit;
+}
+
+.pledge-button {
+    background: #ff9900;
+    color: #111e1f;
+    padding: 15px 35px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 1.2em;
+    font-weight: bold;
+    transition: background 0.3s;
+    margin-top: 15px;
+}
+
+.pledge-button:hover {
+    background: #ffcc00;
+}
+
+.pledge-counter {
+    margin-top: 20px;
+    color: #49c5b6;
+    font-size: 1.2em;
+}
+
+/* --- Recent Pledges Display (Detailed Cards) --- */
+
+.recent-pledges {
+    grid-column: 1 / -1; 
+    text-align: center;
+    padding: 30px 20px;
+    background: #111e1f;
+    margin-top: 40px;
+    border-top: 2px solid #3d6065; 
+}
+
+.recent-pledges h3 {
+    color: #49c5b6;
+    font-size: 1.8em; 
+    margin-bottom: 25px; 
+    text-decoration: underline; 
+    text-decoration-color: #ff9900; 
+    text-underline-offset: 8px;
+    display: inline-block; 
+}
+
+.pledge-list {
+    /* CONSOLIDATED & CORRECTED: Defines the list container for detailed cards */
+    display: flex;
+    flex-direction: column; /* Stacks cards vertically */
+    gap: 15px; /* Space between cards */
+    max-width: 900px; /* Max width for readability */
+    margin: 0 auto;
+    padding: 20px 0;
+}
+
+/* Style for the new detailed card container */
+.recent-pledge-card {
+    background: #2b3b3d;
+    color: #e0e6e7;
+    padding: 20px;
+    border-radius: 12px;
+    border: 1px solid #3d6065;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.7);
+    text-align: left;
+}
+
+.pledge-header {
+    font-size: 1.1em;
+    font-weight: bold;
+    color: #49c5b6; /* Teal accent */
+    border-bottom: 1px solid #3d6065;
+    padding-bottom: 10px;
+    margin-bottom: 10px;
+}
+
+.pledge-details ul {
+    list-style-type: '👉'; /* Fun emoji bullet point */
+    padding-left: 20px;
+    margin-top: 5px;
+}
+
+.pledge-details li {
+    margin-bottom: 5px;
+    font-size: 0.95em;
+}
+
+/* Hides the OLD, conflicting style for the single-line items */
+.recent-pledge-item {
+    display: none; 
+}
+
+
+/* --- FOOTER --- */
+
+footer {
+    background: #1e3a40;
+    color: #a8a8a8;
+    text-align: center;
+    padding: 15px 0;
+    font-size: 0.9em;
+    margin-top: 40px;
+}

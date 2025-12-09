@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Eco. - Community Commitment</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300;600&family=Montserrat:wght@300;400;600&display=swap" rel="stylesheet">
+    
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    
+    <link rel="stylesheet" href="about.css">
+</head>
+<body>
+    <div id="about-bg-overlay"></div>
+
+   <header>
+    <a href="index.html" class="logo">Eco<span style="color:white">.</span></a>
+    
+    <div class="menu-toggle" id="mobile-menu"> 
+        <i class="fas fa-bars"></i>
+    </div>
+    
+    <nav>
+        <ul class="nav-links">
+            <li><a href="index.html">HOME</a></li>
+            <li><a href="story.html">COMMUNITY STORIES</a></li>
+            <li><a href="educ.html">EDUCATION HUB</a></li> 
+            <li><a href="./pledge.php">GREEN PLEDGE</a></li>
+            <li><a href="about.html" class="active">ABOUT</a></li> 
+        </ul>
+    </nav>
+    
+</header>
+    
+    <main class="about-main-content">
+        
+        <section class="intro-bayanihan">
+            <h1 class="section-title"><i class="fas fa-leaf"></i> Rooted in Bayanihan: The Eco. Story</h1>
+            
+            <div class="highlight-box">
+                <p>Eco. was born from the realization that meaningful environmental change requires collective action—a spirit captured perfectly by the Filipino tradition of **Bayanihan**. We provide the tools for individual commitment and connect those actions to form a powerful community movement.</p>
+            </div>
+            
+            <div class="quote-box">
+                "Small, consistent efforts, when multiplied by a million Filipinos, create a powerful tide of change."
+            </div>
+        </section>
+
+        <section class="pillars-section">
+            <h2 class="section-subtitle">Our Core Pillars</h2>
+            <div class="pillar-grid">
+                
+                <div class="pillar-card">
+                    <div class="icon-wrapper"><i class="fas fa-hand-holding-heart"></i></div>
+                    <h3>Practical Pledge</h3>
+                    <p>Actionable, measurable steps customized for local Philippine environmental needs and contexts.</p>
+                </div>
+                
+                <div class="pillar-card">
+                    <div class="icon-wrapper"><i class="fas fa-book-open"></i></div>
+                    <h3>Empowered Education</h3>
+                    <p>Accessible, science-backed information on topics from climate resilience to waste management.</p>
+                </div>
+                
+                <div class="pillar-card">
+                    <div class="icon-wrapper"><i class="fas fa-users"></i></div>
+                    <h3>Visible Community</h3>
+                    <p>Highlighting local achievements and success stories to foster inspiration and collective accountability.</p>
+                </div>
+                
+            </div>
+        </section>
+        
+        <section class="cta-standalone">
+            <h2>Ready to Join the Eco-Movement?</h2>
+            <p>Every click, every pledge, every shared story contributes to the collective effort.</p>
+            <a href="pledge.html" class="cta-button">Take the Green Pledge</a>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Eco. Project | Built with Bayanihan</p>
+    </footer>
+
+    </body>
+
+
+    <script>
+  
+    const menuToggle = document.getElementById('mobile-menu'); 
+    const navLinksContainer = document.querySelector('.nav-links'); 
+    
+ 
+    const icon = menuToggle ? menuToggle.querySelector('i') : null; 
+
+ 
+    if (menuToggle) {
+        menuToggle.addEventListener('click', () => {
+        
+            navLinksContainer.classList.toggle('active'); 
+            
+       
+            if (icon) {
+                if (navLinksContainer.classList.contains('active')) {
+                    icon.classList.replace('fa-bars', 'fa-times');
+                } else {
+                    icon.classList.replace('fa-times', 'fa-bars');
+                }
+            }
+        });
+    }
+</script>
+</html>

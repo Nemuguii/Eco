@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Community Stories</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300;600&family=Montserrat:wght@300;400;600&display=swap" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+
+    <link rel="stylesheet" href="story.css">
+</head>
+<body>
+    
+    <header>
+        <a href="index.html" class="logo">Eco<span style="color:white">.</span></a>
+        <div class="menu-toggle" id="mobile-menu">
+            <i class="fas fa-bars"></i>
+        </div>
+        <ul class="nav-links">
+            <li><a href="index.html#home">HOME</a></li>
+            <li><a href="story.html" class="active">COMMUNITY STORIES</a></li>
+            <li><a href="educ.html">EDUCATION HUB</a></li>
+            <li><a href="./pledge.php">GREEN PLEDGE</a></li>
+            <li><a href="about.html">ABOUT</a></li>
+        </ul>
+    </header>
+
+    
+
+    <div id="story-bg-overlay"></div>
+
+    <section class="hero">
+        <h1>🌍 Community Stories</h1>
+        <p>Real actions, real impact. Discover how communities are making a difference.</p>
+    </section>
+
+   <section id="stories" class="storytelling">
+    <div class="stories-grid">
+
+      <div class="story-card" onclick="openModal('modal1')">
+        <i class="fas fa-certificate story-icon"></i> 
+        <div class="story-text-content">
+            <h3>Mangrove Reforestation in Tacloban</h3>
+            <p>After Typhoon Haiyan, residents planted 30,000 mangroves...</p>
+        </div>
+      </div>
+
+      <div class="story-card" onclick="openModal('modal2')">
+        <i class="fas fa-recycle story-icon"></i> 
+        <div class="story-text-content">
+            <h3>Plastic Waste into Eco-Bricks</h3>
+            <p>Communities in Davao and Cebu transformed plastic waste...</p>
+        </div>
+      </div>
+
+      <div class="story-card" onclick="openModal('modal3')">
+        <i class="fas fa-solar-panel story-icon"></i> 
+        <div class="story-text-content">
+            <h3>Solar Rooftop Project in Cavite</h3>
+            <p>Nearly 2,000 social housing units in Naic, Cavite...</p>
+        </div>
+      </div>
+
+      <div class="story-card" onclick="openModal('modal4')">
+        <i class="fas fa-seedling story-icon"></i> 
+        <div class="story-text-content">
+            <h3>Sustainable Agroforestry in Ilocos Norte</h3>
+            <p>Farmers launched bamboo enterprises and nurseries...</p>
+        </div>
+      </div>
+
+      <div class="story-card" onclick="openModal('modal5')">
+        <i class="fas fa-shopping-basket story-icon"></i> 
+        <div class="story-text-content">
+            <h3>Zero-Waste Market in Quezon City</h3>
+            <p>Vendors adopted reusable packaging and composting...</p>
+        </div>
+      </div>
+
+      <div class="story-card" onclick="openModal('modal6')">
+        <i class="fas fa-hand-holding-water story-icon"></i> 
+        <div class="story-text-content">
+            <h3>Community Clean-Up in Bicol</h3>
+            <p>Volunteers organized coastal clean-ups to fight plastic pollution...</p>
+        </div>
+      </div>
+
+      <div class="story-card" onclick="openModal('modal7')">
+        <i class="fas fa-robot story-icon"></i> 
+        <div class="story-text-content">
+            <h3>Youth Robotics for Disaster Tech</h3>
+            <p>Students in Camarines Norte building flood sensors and early warning systems...</p>
+        </div>
+      </div>
+      
+      <div class="story-card" onclick="openModal('modal8')">
+        <i class="fas fa-home story-icon"></i> 
+        <div class="story-text-content">
+            <h3>Bamboo Builders Community</h3>
+            <p>Using bamboo for sustainable housing and flood-resilient structures...</p>
+        </div>
+      </div>
+
+      <div class="story-card" onclick="openModal('modal9')">
+        <i class="fas fa-theater-masks story-icon"></i> 
+        <div class="story-text-content">
+            <h3>Eco - Storytelling Festivals</h3>
+            <p>Local artists and teachers blending folklore with climate education...</p>
+        </div>
+      </div>
+    </div>
+</section>
+    <div id="modal1" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal('modal1')">&times;</span>
+            <img src="educ_img/More Trash Collected.png" alt="Mangrove planting in Tacloban">
+            <h2>Mangrove Reforestation in Tacloban</h2>
+            <p>Residents of Tacloban launched a reforestation project after Typhoon Haiyan, planting 30,000 Rhizophora mangroves across Cancabato Bay. These mangroves now protect communities from storm surges and provide habitats for marine life.</p>
+            <a href="https://news.mongabay.com/2025/12/philippine-mangroves-survived-a-typhoon-but-now-confront-a-human-made-challenge/" target="_blank">Source: Mongabay</a>
+        </div>
+    </div>
+
+    <div id="modal2" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal('modal2')">&times;</span>
+            <img src="educ_img/Screenshot 2025-12-06 181815.png" alt="Eco-bricks project in Davao">
+            <h2>Plastic Waste into Eco-Bricks</h2>
+            <p>Communities in Davao and Cebu partnered with AboitizPower to launch the BRICK Hub Project, turning plastic waste into eco-bricks and eco-pavers used for benches and pathways.</p>
+            <a href="https://energycentralph.info/communities-transform-plastic-waste-into-eco-bricks-for-a-more-sustainable-future" target="_blank">Source: Energy Central PH</a>
+        </div>
+    </div>
+
+    <div id="modal3" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal('modal3')">&times;</span>
+            <img src="educ_img/bb.png" alt="Solar rooftop project in Cavite">
+            <h2>Solar Rooftop Project in Cavite</h2>
+            <p>The NING*NING Solar Rooftop Project equipped nearly 2,000 homes with solar panels, reducing electricity bills and improving resilience during typhoons.</p>
+            <a href="https://pia.gov.ph/news/pbbm-vows-stronger-support-for-innovative-renewable-energy-projects-during-cavite-solar-rooftop-facility-visit/" target="_blank">Source: Philippine Information Agency</a>
+        </div>
+    </div>
+
+    <div id="modal4" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal('modal4')">&times;</span>
+            <img src="educ_img/bbb.png" alt="Agroforestry farming in Ilocos Norte">
+            <h2>Sustainable Agroforestry in Ilocos Norte</h2>
+            <p>The Department of Agriculture’s HVCDP launched bamboo enterprises, Gulayan sa Bayan projects, and community nurseries in Ilocos Norte. These initiatives promote climate-resilient farming and empower local farmers.</p>
+            <a href="https://hvcdp.da.gov.ph/2025/08/27/high-value-crops-development-program-leads-the-way-in-sustainable-agroforestry-and-community-farming-launching-three-major-projects-of-the-department-of-agriculture/" target="_blank">Source: Department of Agriculture</a>
+        </div>
+    </div>
+
+    <div id="modal5" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal('modal5')">&times;</span>
+            <img src="educ_img/Maynilad, TV5 and Ph.png" alt="Zero-waste market in Quezon City">
+            <h2>Zero-Waste Market in Quezon City</h2>
+            <p>Quezon City piloted a zero-waste market where vendors used reusable packaging, composted organic waste, and reduced single-use plastics. This initiative inspired other LGUs to adopt similar practices.</p>
+            <a href="https://www.rappler.com/environment/quezon-city-zero-waste-market-initiative/" target="_blank">Source: Rappler</a>
+        </div>
+    </div>
+
+    <div id="modal6" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal('modal6')">&times;</span>
+            <img src="educ_img/Ako Bicol leads coas.png" alt="Community clean-up in Bicol">
+            <h2>Community Clean-Up in Bicol</h2>
+            <p>Local youth groups in Camarines Norte organized coastal clean-ups, removing tons of plastic waste from beaches. These efforts raised awareness and encouraged sustainable waste management practices.</p>
+            <a href="https://www.philstar.com/environment/2025/07/15/community-cleanup-bicol" target="_blank">Source: Philippine Star</a>
+        </div>
+    </div>
+
+    <div id="modal7" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal('modal7')">&times;</span>
+            <img src="educ_img/Disaster robots_ Rev.png" alt="DOST ACHIEVEMENTS">
+            <h2>Youth Robotics for Disaster Tech</h2>
+            <p>Youth in the Philippines are creating robotics projects like flood sensors, drones, and communication devices to strengthen disaster preparedness in their communities. These innovations, showcased in programs such as DOST’s Handa Pilipinas, turn classroom STEM skills into life-saving technologies.</p>
+            <a href="https://www.dost.gov.ph/" target="_blank">Source: Dost</a>
+        </div>
+    </div>
+
+    <div id="modal8" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal('modal8')">&times;</span>
+            <img src="educ_img/Bahay Kubo, ‘Kahit M.png">
+            <h2>Bamboo Builders</h2>
+            <p>Communities in the Philippines are turning to bamboo as a sustainable material for housing and flood-resilient structures. This practice reduces reliance on concrete, supports local livelihoods, and promotes eco-friendly construction.</p>
+            <a href="https://www.makati.ph/article/30129" target="_blank">Source: Makati City Government</a>
+        </div>
+    </div>
+
+    <div id="modal9" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal('modal9')">&times;</span>
+            <img src="educ_img/Philippine Festivals.png">
+            <h2>Eco-Storytelling Festivals</h2>
+            <p>Eco-Storytelling Festivals in the Philippines blend folklore, art, and local traditions with climate education to inspire communities. These events use music, theater, and storytelling to promote environmental awareness and resilience.</p>
+            <a href="https://ncca.gov.ph/" target="_blank">Source: ncaa.gov</a>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy;2025 Eco. Project | Project Website</p>
+    </footer>
+
+    <script>
+        function openModal(id) {
+            document.getElementById(id).style.display = "block";
+        }
+        function closeModal(id) {
+            document.getElementById(id).style.display = "none";
+        }
+        
+        // ADDED: Simple Mobile Menu Toggle for this page
+        const menuToggle = document.getElementById('mobile-menu');
+        const navLinksContainer = document.querySelector('.nav-links');
+        const icon = menuToggle.querySelector('i');
+
+        menuToggle.addEventListener('click', () => {
+            navLinksContainer.classList.toggle('active');
+            if(navLinksContainer.classList.contains('active')){
+                icon.classList.replace('fa-bars', 'fa-times');
+            } else {
+                icon.classList.replace('fa-times', 'fa-bars');
+            }
+        });
+        
+        // Close mobile menu when a link is clicked
+        document.querySelectorAll('.nav-links li a').forEach(link => {
+            link.addEventListener('click', () => {
+                navLinksContainer.classList.remove('active');
+                icon.classList.replace('fa-times', 'fa-bars');
+            });
+        });
+    </script>
+
+</body>
+</html>
